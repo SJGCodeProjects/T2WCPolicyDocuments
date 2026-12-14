@@ -1,0 +1,4 @@
+Privacy policy for ShareBuddyBasic
+T2WC operates ShareBuddyBasic to publish videos and captions to an authorised Instagram account. The app uses the Instagram account ID and an access token to publish the media supplied to it. Videos and captions are sent to Meta for publication.  
+
+We retain the access token for 60 days. Uploaded media, captions and publishing logs are kept for 60 days. For privacy questions or deletion requests, contact Scottjgregory@gmail.com.
